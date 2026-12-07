@@ -1,0 +1,230 @@
+{
+  "main": {
+    "id": "42db7978992415f1",
+    "type": "split",
+    "children": [
+      {
+        "id": "9135e7dfde959d3d",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "63759ea4093bd2ee",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "300 - Compliance & Frameworks/OWASP AI Top 10.md",
+                "mode": "preview",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "OWASP AI Top 10"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "9afbf63bf0c45f60",
+    "type": "split",
+    "children": [
+      {
+        "id": "c65fcae5f5f88519",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "ead7ca6f21fec6dd",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "9ab6b820305b985c",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "42001",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "667a8f169c55af92",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ],
+        "currentTab": 1
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "012d667feb69ab4f",
+    "type": "split",
+    "children": [
+      {
+        "id": "fb391e982d5239f4",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "aae4aed22f0543b9",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "300 - Compliance & Frameworks/OWASP AI Top 10.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for OWASP AI Top 10"
+            }
+          },
+          {
+            "id": "137074ff1e360be8",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "2026-04-15.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from 2026-04-15"
+            }
+          },
+          {
+            "id": "9f7c8d7dc881d67e",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "be93896288a728bd",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "408c53ff71fa2641",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "2026-04-15.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of 2026-04-15"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false,
+      "obsidian-importer:Open Importer": false
+    }
+  },
+  "active": "63759ea4093bd2ee",
+  "lastOpenFiles": [
+    "300 - Compliance & Frameworks/ISO-IEC-42001-AI-Standard.md",
+    "000 - Home/🔐 CyberSec Vault — Dashboard.md",
+    "MITRE ATLAS.md",
+    "150 - Financial Services/FS Courses.md",
+    "200 - AI & Emerging Tech/FS AI Threat Library.md",
+    "200 - AI & Emerging Tech/STRIDE for AI-ML.md",
+    "200 - AI & Emerging Tech/STRIDE FOR AI -TEMPLATE.md",
+    "200 - AI & Emerging Tech/ATLAS Threat Modeling.md",
+    "Certifications.md",
+    "300 - Compliance & Frameworks/OWASP AI Top 10.md",
+    "300 - Compliance & Frameworks/OWASP AI Top 10.txt.sb-c5976b72-t7Hlj7",
+    "300 - Compliance & Frameworks/OWASP AI Top 10.txt",
+    "300 - Compliance & Frameworks/New Text File.txt",
+    "300 - Compliance & Frameworks/ISO-IEC 23894 — AI Risk Management.md",
+    "500 - Misc/AI Threat Model Template.md",
+    "500 - Misc/New Text File.txt.sb-c5976b72-hMAVKt",
+    "500 - Misc/New Text File.txt",
+    "500 - Misc/AI Risk Register Template.md",
+    "500 - Misc/New Text File.md",
+    "Attachments/Pasted image 20260416081807.png",
+    "400 - Skills & CPD/Oxford Learning.md",
+    "Attachments/1735212320Module 1 Introduction to AI in Banking 1.pdf",
+    "Attachments/1735212320Module 1 Introduction to AI in Banking.pdf",
+    "400 - Skills & CPD/AI Upskilling.md",
+    "400 - Skills & CPD/Hax Workbook.md",
+    "AI Governance MOC.md",
+    "2026-04-15.md",
+    "Context",
+    "untitled folder",
+    "500 - Misc/Commands.md",
+    "500 - Misc/Shortcuts.md",
+    "Attachments/Pasted image 20260415184201.png",
+    "Attachments",
+    "500 - Misc/Shortcuts copy.md",
+    "Skills Tracker.md",
+    "500 - Misc/Weekly Intel Review copy.md",
+    "500 - Misc/Weekly Intel Review.md",
+    "PCI-DSS.md",
+    "Untitled.canvas"
+  ]
+}

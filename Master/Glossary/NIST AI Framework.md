@@ -1,0 +1,1 @@
+https://www.linkedin.com/posts/semola_aigovernance-riskmanagement-generativeai-share-7451041156353892352-crZj/?utm_source=social_share_send&utm_medium=ios_app&rcm=ACoAAApbgi0BEV20oVyHTnfqtnCX2Q-DnwxKseg&utm_campaign=share_via

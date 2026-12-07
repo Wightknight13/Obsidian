@@ -1,0 +1,1 @@
+[An in-depth look at supply chain attacks, including real-world examples and strategies for understanding and mitigating these risks.](https://www.wiz.io/academy/application-security/supply-chain-attacks)

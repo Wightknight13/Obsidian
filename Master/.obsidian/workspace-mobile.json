@@ -1,0 +1,202 @@
+{
+  "main": {
+    "id": "7ec9154538570ee0",
+    "type": "split",
+    "children": [
+      {
+        "id": "c0ceaca960168a83",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "3a49e525b64513c1",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Tech Knowledge Base/AI & Tech/AI & Emerging Tech/AI Beyond LLMs.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "AI Beyond LLMs"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "d837778ce6688563",
+    "type": "mobile-drawer",
+    "children": [
+      {
+        "id": "e2b6e06d04683a79",
+        "type": "leaf",
+        "state": {
+          "type": "file-explorer",
+          "state": {
+            "sortOrder": "alphabetical",
+            "autoReveal": false,
+            "showSearch": false,
+            "searchQuery": ""
+          },
+          "icon": "lucide-folder-closed",
+          "title": "Files"
+        }
+      },
+      {
+        "id": "2378789fc50930c4",
+        "type": "leaf",
+        "state": {
+          "type": "search",
+          "state": {
+            "query": "",
+            "matchingCase": false,
+            "explainSearch": false,
+            "collapseAll": false,
+            "extraContext": false,
+            "sortOrder": "alphabetical"
+          },
+          "icon": "lucide-search",
+          "title": "Search"
+        }
+      },
+      {
+        "id": "a5525fce6750d034",
+        "type": "leaf",
+        "state": {
+          "type": "tag",
+          "state": {
+            "sortOrder": "frequency",
+            "useHierarchy": true,
+            "showSearch": false,
+            "searchQuery": ""
+          },
+          "icon": "lucide-tags",
+          "title": "Tags"
+        }
+      },
+      {
+        "id": "302afc4e22b8095e",
+        "type": "leaf",
+        "state": {
+          "type": "all-properties",
+          "state": {
+            "sortOrder": "frequency",
+            "showSearch": false,
+            "searchQuery": ""
+          },
+          "icon": "lucide-archive",
+          "title": "All properties"
+        }
+      },
+      {
+        "id": "f4a0fb1a37389891",
+        "type": "leaf",
+        "state": {
+          "type": "bookmarks",
+          "state": {},
+          "icon": "lucide-bookmark",
+          "title": "Bookmarks"
+        }
+      }
+    ],
+    "currentTab": 0
+  },
+  "right": {
+    "id": "6f70d5a2d92f383a",
+    "type": "mobile-drawer",
+    "children": [
+      {
+        "id": "3a59cbe545fa538a",
+        "type": "leaf",
+        "state": {
+          "type": "backlink",
+          "state": {
+            "file": "Tech Knowledge Base/Blockchain Oracles.md",
+            "collapseAll": false,
+            "extraContext": false,
+            "sortOrder": "alphabetical",
+            "showSearch": false,
+            "searchQuery": "",
+            "backlinkCollapsed": false,
+            "unlinkedCollapsed": true
+          },
+          "icon": "links-coming-in",
+          "title": "Backlinks"
+        }
+      },
+      {
+        "id": "d37a6724b5a38b2d",
+        "type": "leaf",
+        "state": {
+          "type": "outgoing-link",
+          "state": {
+            "file": "Chainlink Codecamp Python Blockchain.md",
+            "linksCollapsed": false,
+            "unlinkedCollapsed": true
+          },
+          "icon": "links-going-out",
+          "title": "Outgoing links"
+        }
+      },
+      {
+        "id": "b8b593b29372f8f4",
+        "type": "leaf",
+        "state": {
+          "type": "outline",
+          "state": {
+            "file": "Chainlink Codecamp Python Blockchain.md",
+            "followCursor": false,
+            "showSearch": false,
+            "searchQuery": ""
+          },
+          "icon": "lucide-list",
+          "title": "Outline"
+        }
+      }
+    ],
+    "currentTab": 0
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "3a49e525b64513c1",
+  "lastOpenFiles": [
+    "Glossary/Baphomet.md",
+    "Glossary/Apprentice Pillar.md",
+    "Tech Knowledge Base/Blockchain Oracles.md",
+    "Leadership/Leadership Office Animals.md",
+    "Leadership/Remember names.md",
+    "Leadership/PDSA.md",
+    "Leadership/Bucket List.md",
+    "Leadership/Amy Cuddy.md",
+    "Glossary/Bridge of Incident.md",
+    "James Nester Breathing.md",
+    "Glossary/Viktor Frankl.md",
+    "Glossary/Visconti-Sforza.md",
+    "Glossary/Don Miguel Ruiz — The Four Agreements.md",
+    "Glossary/Tarot.md",
+    "NLP.md",
+    "responsible.md",
+    "Tech Knowledge Base/AI & Tech/AI & Emerging Tech/? Ai Governance.md",
+    "Tech Knowledge Base/Training Ai Builder.md",
+    "Tech Knowledge Base/AI & Tech/Skills & CPD/00_Career_Overview.md",
+    "Glossary/Cerberus.md",
+    "Glossary/Éliphas Lévi.md",
+    "Glossary/Gregory Hays.md",
+    "Glossary/Gnosticism.md",
+    "Glossary/Interdependence.md",
+    "CTF Vault/00-INDEX/CTF-MASTER-INDEX.md",
+    "2026-05-26.md"
+  ]
+}

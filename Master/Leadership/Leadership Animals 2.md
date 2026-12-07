@@ -1,0 +1,1 @@
+[![politics in the workplace](https://thinkingfocus.com/wp-content/uploads/2019/02/power-880x581.jpg "Politics in the workplace: Dealing with sheep, donkeys, foxes and owls")](https://thinkingfocus.com/wp-content/uploads/2019/02/power.jpg "Politics in the workplace: Dealing with sheep, donkeys, foxes and owls")

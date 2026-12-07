@@ -1,0 +1,185 @@
+{
+  "main": {
+    "id": "d1b52bdccf446618",
+    "type": "split",
+    "children": [
+      {
+        "id": "d5cf03b2d6e0e73c",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "8f8124a2fe1dfe75",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "New tab"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "fa16180db22cd7a1",
+    "type": "mobile-drawer",
+    "children": [
+      {
+        "id": "94eac0485589ec49",
+        "type": "leaf",
+        "state": {
+          "type": "file-explorer",
+          "state": {
+            "sortOrder": "byModifiedTime",
+            "autoReveal": false
+          },
+          "icon": "lucide-folder-closed",
+          "title": "Files"
+        }
+      },
+      {
+        "id": "bb9fe97a289739e7",
+        "type": "leaf",
+        "state": {
+          "type": "search",
+          "state": {
+            "query": "",
+            "matchingCase": false,
+            "explainSearch": false,
+            "collapseAll": false,
+            "extraContext": false,
+            "sortOrder": "alphabetical"
+          },
+          "icon": "lucide-search",
+          "title": "Search"
+        }
+      },
+      {
+        "id": "9e8d9b0ea3288f40",
+        "type": "leaf",
+        "state": {
+          "type": "tag",
+          "state": {
+            "sortOrder": "frequency",
+            "useHierarchy": true,
+            "showSearch": false,
+            "searchQuery": ""
+          },
+          "icon": "lucide-tags",
+          "title": "Tags"
+        }
+      },
+      {
+        "id": "35559e8aa62789f0",
+        "type": "leaf",
+        "state": {
+          "type": "all-properties",
+          "state": {
+            "sortOrder": "frequency",
+            "showSearch": false,
+            "searchQuery": ""
+          },
+          "icon": "lucide-archive",
+          "title": "All properties"
+        }
+      },
+      {
+        "id": "6a62a4b83946871c",
+        "type": "leaf",
+        "state": {
+          "type": "bookmarks",
+          "state": {},
+          "icon": "lucide-bookmark",
+          "title": "Bookmarks"
+        }
+      }
+    ],
+    "currentTab": 0
+  },
+  "right": {
+    "id": "e140733ccc0f5034",
+    "type": "mobile-drawer",
+    "children": [
+      {
+        "id": "b83f6cf33a86580d",
+        "type": "leaf",
+        "state": {
+          "type": "backlink",
+          "state": {
+            "collapseAll": false,
+            "extraContext": false,
+            "sortOrder": "alphabetical",
+            "showSearch": false,
+            "searchQuery": "",
+            "backlinkCollapsed": false,
+            "unlinkedCollapsed": true
+          },
+          "icon": "links-coming-in",
+          "title": "Backlinks"
+        }
+      },
+      {
+        "id": "e37f4d183b078aeb",
+        "type": "leaf",
+        "state": {
+          "type": "outgoing-link",
+          "state": {
+            "linksCollapsed": false,
+            "unlinkedCollapsed": true
+          },
+          "icon": "links-going-out",
+          "title": "Outgoing links"
+        }
+      },
+      {
+        "id": "100e1802683a66af",
+        "type": "leaf",
+        "state": {
+          "type": "outline",
+          "state": {
+            "followCursor": false,
+            "showSearch": false,
+            "searchQuery": ""
+          },
+          "icon": "lucide-list",
+          "title": "Outline"
+        }
+      }
+    ],
+    "currentTab": 0
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false,
+      "obsidian-importer:Open Importer": false
+    }
+  },
+  "active": "8f8124a2fe1dfe75",
+  "lastOpenFiles": [
+    "200 - AI & Emerging Tech/AI Beyond LLMs.md",
+    "An in-depth look at supply chain attacks, including real-world examples and strategies for understanding and mitigating these risks..md",
+    "Glitch tokens.md",
+    "Untitled",
+    "400 - Skills & CPD/Hugging Face.md",
+    "200 - AI & Emerging Tech/AI Glossary.md",
+    "100 - Threats & Intel/AI News and Intel.md",
+    "Attachments/IMG_0930.jpg",
+    "? Ai Governance.md",
+    "Fortifying the enterprise 10 actions to take now for AI-ready cyber resilience.md",
+    "200 - AI & Emerging Tech/FS AI Threat Library.md",
+    "Sector Risk Advisory Preparing the Enterprise for AI-Enabled Vulnerability Discovery | FS-ISAC.md",
+    "Attachments/SectorRiskAdvisory_PreparingtheEnterpriseforAI-EnabledVulnerabilityDiscovery.pdf",
+    "Securing the next generation of AI agents.md",
+    "2026-04-15.md",
+    "300 - Compliance & Frameworks/ISO-IEC-42001-AI-Standard.md",
+    "000 - Home/🔐 CyberSec Vault — Dashboard.md"
+  ]
+}

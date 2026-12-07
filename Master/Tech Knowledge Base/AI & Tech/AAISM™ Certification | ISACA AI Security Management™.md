@@ -1,0 +1,1 @@
+[AAISM™ Certification | ISACA AI Security Management™](https://www.isaca.org/credentialing/aaism)

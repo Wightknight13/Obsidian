@@ -1,0 +1,1 @@
+[hack::soho | Policy Enforced Identity Attestation For Kubernetes Workloads | Mohamed Shahat](https://youtu.be/oEQG3LDfz_0)

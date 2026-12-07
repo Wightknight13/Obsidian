@@ -1,0 +1,1 @@
+Wrote the modern translation of Meditations by [[Marcus Aurelius]]

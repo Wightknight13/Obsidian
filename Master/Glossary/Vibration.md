@@ -1,0 +1,1 @@
+this reminds me of [[William Walker Atkinson]] talking about vibrations

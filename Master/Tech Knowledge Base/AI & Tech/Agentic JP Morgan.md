@@ -1,0 +1,1 @@
+https://www.linkedin.com/posts/dr-mongi-hamdi-22372724_ai-artificialintelligence-governance-share-7461558816103563264-JGIr/?utm_source=share&utm_medium=member_ios&rcm=ACoAAApbgi0BEV20oVyHTnfqtnCX2Q-DnwxKseg

@@ -1,0 +1,298 @@
+{
+  "main": {
+    "id": "b4f747885583a9ea",
+    "type": "split",
+    "children": [
+      {
+        "id": "5828b287e58088b3",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "024024a764d80c05",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Master/00 - Master Index.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "00 - Master Index"
+            }
+          },
+          {
+            "id": "2c5dc1e7c83df963",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Master/Glossary/Dawkins.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "Dawkins"
+            }
+          }
+        ],
+        "currentTab": 1
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "17b0ab3a634c586f",
+    "type": "split",
+    "children": [
+      {
+        "id": "284a46f984c6e3bc",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "e309f764e42d7cae",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": true,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "43df5e770ce9ad1a",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "e500783e980f50df",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 580.0390625
+  },
+  "right": {
+    "id": "99ae0e6d43ac4b74",
+    "type": "split",
+    "children": [
+      {
+        "id": "19b9646b7a07b4b9",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "6fa9153fbe1e49b5",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Master/2026-05-22.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for 2026-05-22"
+            }
+          },
+          {
+            "id": "b8b9b74c103d5daf",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Master/2026-05-22.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from 2026-05-22"
+            }
+          },
+          {
+            "id": "29b97509544af636",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "33f507c599592f4a",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "88f4e7f44f7a4aad",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Wightman/200 - AI & Emerging Tech/MITRE ATLAS.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of MITRE ATLAS"
+            }
+          },
+          {
+            "id": "85e256727309d1f1",
+            "type": "leaf",
+            "state": {
+              "type": "file-properties",
+              "state": {
+                "file": "Master/2026-05-22.md"
+              },
+              "icon": "lucide-info",
+              "title": "File properties for 2026-05-22"
+            }
+          },
+          {
+            "id": "070b2dd5d54e3557",
+            "type": "leaf",
+            "state": {
+              "type": "smart-connections-view",
+              "state": {},
+              "icon": "lucide-ghost",
+              "title": "smart-connections-view"
+            }
+          }
+        ],
+        "currentTab": 5
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false,
+      "templater-obsidian:Templater": false,
+      "etymology-lookup:Etymology Lookup": false
+    }
+  },
+  "active": "2c5dc1e7c83df963",
+  "lastOpenFiles": [
+    "Master/Tech Knowledge Base/AI & Tech/AI & Emerging Tech/Financial Sector Threats.md",
+    "Master/Glossary/Dawkins.md",
+    "Master/Glossary/Dawkins",
+    "Master/Tech Knowledge Base/AI & Tech/AI & Emerging Tech/ATLAS Threat Modeling.md",
+    "Master/Tech Knowledge Base/Yann LeCun.md",
+    "Master/Tech Knowledge Base/AI & Tech/AI & Emerging Tech/AI Beyond LLMs.md",
+    "Master/Tech Knowledge Base/AI & Tech/AI & Emerging Tech/? Ai Governance.md",
+    "Master/ISC2/Domain 5/5.1-ai-secops-foundations-and-readiness.md",
+    "Mermaid.md",
+    "Master/ISC2/Domain 5/00-overview.md",
+    "Master/ISC2/Domain 5/5.2-monitoring-logging-and-telemetry.md",
+    "Master/ISC2/Domain 5/5.3-runtime-threat-detection.md",
+    "Master/ISC2/Domain 5/5.4-vulnerability-and-asset-posture.md",
+    "Master/ISC2/Domain 5/5.5-ai-incident-response-and-containment.md",
+    "Master/ISC2/Domain 5/5.6-investigation-eradication-and-forensics.md",
+    "Master/ISC2/Domain 5/5.7-recovery-continuity-and-post-incident-review.md",
+    "Master/00 - Master Index.md",
+    "Master/ISC2/Domain 6",
+    "Master/ISC2/Domain 5",
+    "Master/ISC2/Domain 3/3.1-data-governance-lineage-and-accountability.md",
+    "Master/ISC2/Domain 2/2.4-data-privacy-protection-and-ip.md",
+    "Master/ISC2/Domain 3/00-overview.md",
+    "Master/ISC2/Domain 3/3.2-data-privacy-and-compliance-controls.md",
+    "Master/ISC2/Domain 3/3.3-secure-training-data-and-datasets.md",
+    "Master/ISC2/Domain 3/3.4-cryptographic-and-data-protection-solutions.md",
+    "Master/ISC2/Domain 3/3.5-model-lifecycle-and-security-governance.md",
+    "Master/ISC2/Domain 3/3.6-model-confidentiality-integrity-and-availability.md",
+    "Master/ISC2/Domain 3/3.7-data-and-model-supply-chain-risk.md",
+    "Master/ISC2/Domain 3/05-self-check-and-cheatsheet.md",
+    "Master/ISC2/Domain 3",
+    "Master/ISC2/Domain 2",
+    "Master/ISC2/Domain 1",
+    "Master/ISC2/Domain 4/Untitled",
+    "Master/ISC2/Domain 4",
+    "Master/ISC2/untitled folder",
+    "Master/ISC2",
+    "Master/Tech Knowledge Base/AI & Tech/Attachments/Pasted image 20260526151257.png",
+    "Master/Tech Knowledge Base/AI & Tech/Attachments/Pasted image 20260526123449.png",
+    "Master/Tech Knowledge Base/AI & Tech/Attachments/Pasted image 20260514215504.png",
+    "Master/Tech Knowledge Base/AI & Tech/Attachments/Pasted image 20260514154913.png",
+    "Master/Tech Knowledge Base/AI & Tech/Attachments/Pasted image 20260514154853.png",
+    "Master/Tech Knowledge Base/AI & Tech/Attachments/Pasted image 20260514094425.png",
+    "Master/Tech Knowledge Base/AI & Tech/Attachments/Pasted image 20260513203613.png",
+    "Master/Tech Knowledge Base/AI & Tech/Attachments/Pasted image 20260513203600.png",
+    "Master/Tech Knowledge Base/AI & Tech/Attachments/Pasted image 20260505125954.png",
+    "Master/Tech Knowledge Base/AI & Tech/Attachments/Pasted image 20260416081807.png",
+    "Untitled.canvas"
+  ]
+}

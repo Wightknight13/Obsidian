@@ -1,0 +1,1 @@
+Reminds me of the test you get when applying for a job. Dennis Hardie, told me about this.

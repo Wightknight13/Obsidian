@@ -1,0 +1,1 @@
+[Fortifying the enterprise: 10 actions to take now for AI-ready cyber resilience](https://www.jpmorganchase.com/about/technology/blog/fortifying-the-enterprise-10-actions-to-take-now-for-ai-ready-cyber-resilience)

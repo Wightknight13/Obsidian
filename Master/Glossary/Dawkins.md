@@ -1,0 +1,3 @@
+**Richard Dawkins** is a British evolutionary biologist and author. He became famous through books such as _The Selfish Gene_ (1976), which popularised the idea of genes as a key unit of natural selection, and later _The God Delusion_ (2006), which argued for atheism and scientific reasoning.
+
+**[[Leonard Adleman]]** appears to admire Dawkins primarily for his ideas about evolution and information. In a 2024 work titled _Darwin Turing Dawkins: Building a General Theory of Evolution_, Adleman explicitly says he is using insights from **Alan Turing** and **Richard Dawkins** to explore how evolutionary principles apply not only to genes but also to information in brains and computers

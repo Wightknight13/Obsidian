@@ -1,0 +1,2 @@
+https://www.leadershipcentre.org.uk/artofchangemaking/theory/owl-fox-donkey-sheep/
+## ![](https://www.leadershipcentre.org.uk/artofchangemaking/wp-content/uploads/2017/01/model-of-political-skills.png)

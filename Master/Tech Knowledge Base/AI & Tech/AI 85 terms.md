@@ -1,0 +1,1 @@
+https://www.linkedin.com/posts/most-people-use-ai-every-day-but-very-few-share-7465241858760278017-jhgM/?utm_source=share&utm_medium=member_ios&rcm=ACoAAApbgi0BEV20oVyHTnfqtnCX2Q-DnwxKseg
