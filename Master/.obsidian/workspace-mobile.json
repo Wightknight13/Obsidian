@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Tech Knowledge Base/AI & Tech/AI & Emerging Tech/AI Beyond LLMs.md",
+                "file": "ISC2/Domain 1/1.1-ai-concepts-and-ecosystem.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "AI Beyond LLMs"
+              "title": "1.1-ai-concepts-and-ecosystem"
             }
           }
         ]
@@ -172,6 +172,11 @@
   },
   "active": "3a49e525b64513c1",
   "lastOpenFiles": [
+    "00 - Master Index.md",
+    "AI Security MOC.md",
+    "Prompt Injection.md",
+    "LLMs.md",
+    "Tech Knowledge Base/AI & Tech/AI & Emerging Tech/AI Beyond LLMs.md",
     "Glossary/Baphomet.md",
     "Glossary/Apprentice Pillar.md",
     "Tech Knowledge Base/Blockchain Oracles.md",
@@ -192,11 +197,6 @@
     "Tech Knowledge Base/Training Ai Builder.md",
     "Tech Knowledge Base/AI & Tech/Skills & CPD/00_Career_Overview.md",
     "Glossary/Cerberus.md",
-    "Glossary/Éliphas Lévi.md",
-    "Glossary/Gregory Hays.md",
-    "Glossary/Gnosticism.md",
-    "Glossary/Interdependence.md",
-    "CTF Vault/00-INDEX/CTF-MASTER-INDEX.md",
-    "2026-05-26.md"
+    "Glossary/Éliphas Lévi.md"
   ]
 }

@@ -37,7 +37,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Master/Glossary/Dawkins.md",
+                "file": "Master/Tech Knowledge Base/AI & Tech/AI Sec Lan Garak Run 1.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -52,7 +52,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "Dawkins"
+              "title": "AI Sec Lan Garak Run 1"
             }
           }
         ],
@@ -115,7 +115,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 580.0390625
+    "width": 467.72265625
   },
   "right": {
     "id": "99ae0e6d43ac4b74",
@@ -257,35 +257,40 @@
   },
   "active": "2c5dc1e7c83df963",
   "lastOpenFiles": [
-    "Master/Tech Knowledge Base/AI & Tech/AI & Emerging Tech/Financial Sector Threats.md",
+    "Master/Tech Knowledge Base/AI & Tech/AI & Emerging Tech/AI Security Lab Setup.md",
+    "Master/Tech Knowledge Base/AI & Tech/AI Sec Lan Garak Run 1.md",
+    "Master/Tech Knowledge Base/AI & Tech/AI & Emerging Tech/AI Sec Lab.md",
+    "Master/Tech Knowledge Base/AI & Tech/AI & Emerging Tech/AI Security Lab Tools.md",
+    "Pasted image 20261208152646.png",
+    "Pasted image 20261208152410.png",
+    "Pasted image 20261208151908.png",
+    "Pasted image 20261208151847.png",
+    "Master/Glossary/13 October 1307.md",
+    "Master/CTF Vault/12-Blockchain/Blockchain-Hacking-Master.md",
+    "Master/ISC2/Domain 6/6.1-ai-threat-modeling-and-intelligence.md",
+    "Master/ISC2/Domain 6/00-overview.md",
+    "Master/00 - Master Index.md",
+    "Master/ISC2/Domain 6/6.2-secure-ai-development-lifecycle-and-change.md",
+    "Master/ISC2/Domain 6/6.3-secure-ai-supply-chain-procurement-and-provenance.md",
+    "Master/ISC2/Domain 6/6.4-ai-security-testing-and-red-teaming.md",
+    "Master/ISC2/Domain 6/6.5-evaluating-validating-and-reporting-findings.md",
+    "Master/ISC2/Domain 6/6.6-mitigations-implementation-and-validation.md",
+    "Master/ISC2/Domain 6/05-self-check-and-cheatsheet.md",
+    "Master/Prompt Injection.md",
+    "Master/Mermaid.md",
+    "Master/AI Security MOC.md",
+    "Master/LLMs.md",
+    "Master/2026-05-26.md",
+    "Pasted image 20261207170156.png",
     "Master/Glossary/Dawkins.md",
+    "Master/Tech Knowledge Base/AI & Tech/AI & Emerging Tech/Financial Sector Threats.md",
     "Master/Glossary/Dawkins",
     "Master/Tech Knowledge Base/AI & Tech/AI & Emerging Tech/ATLAS Threat Modeling.md",
     "Master/Tech Knowledge Base/Yann LeCun.md",
     "Master/Tech Knowledge Base/AI & Tech/AI & Emerging Tech/AI Beyond LLMs.md",
     "Master/Tech Knowledge Base/AI & Tech/AI & Emerging Tech/? Ai Governance.md",
-    "Master/ISC2/Domain 5/5.1-ai-secops-foundations-and-readiness.md",
-    "Mermaid.md",
-    "Master/ISC2/Domain 5/00-overview.md",
-    "Master/ISC2/Domain 5/5.2-monitoring-logging-and-telemetry.md",
-    "Master/ISC2/Domain 5/5.3-runtime-threat-detection.md",
-    "Master/ISC2/Domain 5/5.4-vulnerability-and-asset-posture.md",
-    "Master/ISC2/Domain 5/5.5-ai-incident-response-and-containment.md",
-    "Master/ISC2/Domain 5/5.6-investigation-eradication-and-forensics.md",
-    "Master/ISC2/Domain 5/5.7-recovery-continuity-and-post-incident-review.md",
-    "Master/00 - Master Index.md",
     "Master/ISC2/Domain 6",
     "Master/ISC2/Domain 5",
-    "Master/ISC2/Domain 3/3.1-data-governance-lineage-and-accountability.md",
-    "Master/ISC2/Domain 2/2.4-data-privacy-protection-and-ip.md",
-    "Master/ISC2/Domain 3/00-overview.md",
-    "Master/ISC2/Domain 3/3.2-data-privacy-and-compliance-controls.md",
-    "Master/ISC2/Domain 3/3.3-secure-training-data-and-datasets.md",
-    "Master/ISC2/Domain 3/3.4-cryptographic-and-data-protection-solutions.md",
-    "Master/ISC2/Domain 3/3.5-model-lifecycle-and-security-governance.md",
-    "Master/ISC2/Domain 3/3.6-model-confidentiality-integrity-and-availability.md",
-    "Master/ISC2/Domain 3/3.7-data-and-model-supply-chain-risk.md",
-    "Master/ISC2/Domain 3/05-self-check-and-cheatsheet.md",
     "Master/ISC2/Domain 3",
     "Master/ISC2/Domain 2",
     "Master/ISC2/Domain 1",
@@ -298,11 +303,6 @@
     "Master/Tech Knowledge Base/AI & Tech/Attachments/Pasted image 20260514215504.png",
     "Master/Tech Knowledge Base/AI & Tech/Attachments/Pasted image 20260514154913.png",
     "Master/Tech Knowledge Base/AI & Tech/Attachments/Pasted image 20260514154853.png",
-    "Master/Tech Knowledge Base/AI & Tech/Attachments/Pasted image 20260514094425.png",
-    "Master/Tech Knowledge Base/AI & Tech/Attachments/Pasted image 20260513203613.png",
-    "Master/Tech Knowledge Base/AI & Tech/Attachments/Pasted image 20260513203600.png",
-    "Master/Tech Knowledge Base/AI & Tech/Attachments/Pasted image 20260505125954.png",
-    "Master/Tech Knowledge Base/AI & Tech/Attachments/Pasted image 20260416081807.png",
     "Untitled.canvas"
   ]
 }
