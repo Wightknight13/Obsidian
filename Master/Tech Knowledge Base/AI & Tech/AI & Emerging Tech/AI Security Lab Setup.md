@@ -167,6 +167,7 @@ Expected output:
 NAME         ID              SIZE
 
 llama3:8b    xxxxxxxx        4.7 GB
+dolphin
 
 ```
 

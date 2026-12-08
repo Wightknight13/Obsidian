@@ -37,7 +37,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Master/Tech Knowledge Base/AI & Tech/AI Sec Lan Garak Run 1.md",
+                "file": "Master/Tech Knowledge Base/AI & Tech/AI & Emerging Tech/AI sec Lab Learnings 1.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -52,7 +52,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "AI Sec Lan Garak Run 1"
+              "title": "AI sec Lab Learnings 1"
             }
           }
         ],
@@ -239,7 +239,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 200
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -257,10 +257,11 @@
   },
   "active": "2c5dc1e7c83df963",
   "lastOpenFiles": [
+    "Master/Tech Knowledge Base/AI & Tech/AI & Emerging Tech/AI Sec Lab.md",
+    "Master/Tech Knowledge Base/AI & Tech/AI & Emerging Tech/AI sec Lab Learnings 1.md",
+    "Master/Tech Knowledge Base/AI & Tech/AI & Emerging Tech/AI Security Lab Tools.md",
     "Master/Tech Knowledge Base/AI & Tech/AI & Emerging Tech/AI Security Lab Setup.md",
     "Master/Tech Knowledge Base/AI & Tech/AI Sec Lan Garak Run 1.md",
-    "Master/Tech Knowledge Base/AI & Tech/AI & Emerging Tech/AI Sec Lab.md",
-    "Master/Tech Knowledge Base/AI & Tech/AI & Emerging Tech/AI Security Lab Tools.md",
     "Pasted image 20261208152646.png",
     "Pasted image 20261208152410.png",
     "Pasted image 20261208151908.png",
@@ -288,7 +289,6 @@
     "Master/Tech Knowledge Base/AI & Tech/AI & Emerging Tech/ATLAS Threat Modeling.md",
     "Master/Tech Knowledge Base/Yann LeCun.md",
     "Master/Tech Knowledge Base/AI & Tech/AI & Emerging Tech/AI Beyond LLMs.md",
-    "Master/Tech Knowledge Base/AI & Tech/AI & Emerging Tech/? Ai Governance.md",
     "Master/ISC2/Domain 6",
     "Master/ISC2/Domain 5",
     "Master/ISC2/Domain 3",

@@ -7,6 +7,7 @@
 		- [[AI in Security MOC]]
 		- [[AI News and Intel]]
 		- [[AI Risk Strategist]]
+		- [[AI sec Lab Learnings 1]]
 		- [[AI Sec Lab]]
 		- [[AI Security Lab Setup]]
 		- [[AI Security Lab Tools]]
